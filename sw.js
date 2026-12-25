@@ -1,4 +1,4 @@
-// version 3.6 : la page vient d'internet si possible (toujours la dernière version), sinon de la copie gardée
+// version 3.8 : la page vient d'internet si possible (toujours la dernière version), sinon de la copie gardée
 const C='estelle-flo',F=['./','manifest.webmanifest','icone-192.png','icone-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));

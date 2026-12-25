@@ -1,0 +1,33 @@
+{
+ "id": "./",
+ "name": "Estelle et Flo et la course du 12 juin",
+ "short_name": "Estelle et Flo",
+ "description": "Cours main dans la main avec les mariés à travers 18 mondes, jusqu’au 12 juin !",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#c22f58",
+ "theme_color": "#c22f58",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

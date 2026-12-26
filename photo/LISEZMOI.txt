@@ -1,0 +1,2 @@
+Photos de matières et modèles : Poly Haven (https://polyhaven.com), licence CC0, domaine public.
+mN = couleur, hN = hauteur ; les autres sont des vues des modèles tree_small_02, island_tree_01, fir_sapling_medium, quiver_tree_02, boulder_01, modular_fort_01 et modular_urban_apartments_facade.
